@@ -4,6 +4,26 @@ A professional **MERN Stack Task Management System** designed with enterprise ar
 
 ---
 
+## Landing Page
+![Landing](screenshot/lp.png)
+
+## Admin Portal
+![Admin](screenshot/admin.png)
+
+## Admin Dashboard
+![Admin Dashboard](screenshot/adminds.png)
+
+## Employee Portal
+![Employee](screenshot/emp.png)
+
+## Employee Dashboard
+![Employee Dashboard](screenshot/empds.png)
+
+## Registration
+![Register](screenshot/reg.png)">
+
+---
+
 # Project Overview
 
 This application provides a structured platform where administrators manage employees and assign tasks, while employees track their assigned work and update progress.
